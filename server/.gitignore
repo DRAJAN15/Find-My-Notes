@@ -1,0 +1,7 @@
+#dotenv 
+
+.env
+
+
+#node_module
+node_modules/
